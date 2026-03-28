@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scikit-learn
+nltk
+beautifulsoup4
+rapidfuzz
+xgboost
